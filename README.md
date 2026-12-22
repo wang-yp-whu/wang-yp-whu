@@ -10,8 +10,10 @@ Focus on **LLM Agent Systems**, **Tool-Use Harnesses**, and **LLM Post-Training 
 | **morluto/rea** | [#22301](https://github.com/morluto/rea/pull/22301) | Merged | Truncate only over-budget agent failure summary fields and reuse unused budget |
 | **anthropics/claude-agent-sdk-python** | [#1682](https://github.com/anthropics/claude-agent-sdk-python/pull/1682) | Open | Pass through valid JSON Schema dicts omitting `properties` in `@tool` |
 | **pytorch/pytorch** | [#209346](https://github.com/pytorch/pytorch/pull/209346) | Open | Preserve `float64` precision for compiled optimizer step constants |
+| **can1357/oh-my-pi** | [#23889](https://github.com/can1357/oh-my-pi/pull/23889) | Open | Enforce plan-mode guard, `restrictedFolders`, and delimited URL write tiers in `ast_edit` |
+| **Niko1221/Strata** | [#10641](https://github.com/Niko1221/Strata/pull/10641) | Open | Ignore `<tool_call>` inside `<think>` blocks and abort malformed call names in `Ling32Dialect` |
 
-<sub>Selected root-cause bug reports: [langchain-ai/langgraph#10153](https://github.com/langchain-ai/langgraph/issues/10153) · [langchain-ai/deepagents#8611](https://github.com/langchain-ai/deepagents/issues/8611) · [pytorch/pytorch#209563](https://github.com/pytorch/pytorch/issues/209563) · [pytorch/pytorch#209564](https://github.com/pytorch/pytorch/issues/209564)</sub>
+<sub>Selected root-cause bug reports: [langchain-ai/langgraph#10153](https://github.com/langchain-ai/langgraph/issues/10153) · [langchain-ai/deepagents#8786](https://github.com/langchain-ai/deepagents/issues/8786) · [pytorch/pytorch#209563](https://github.com/pytorch/pytorch/issues/209563) · [pytorch/pytorch#209564](https://github.com/pytorch/pytorch/issues/209564)</sub>
 
 ### Featured Project
 
